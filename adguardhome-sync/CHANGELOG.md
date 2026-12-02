@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.10.2
+
+- Upgrade AdGuard Home Sync version to 0.10.2
+
 ## 0.10.1
 
 - Upgrade AdGuard Home Sync version to 0.10.1
